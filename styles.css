@@ -200,7 +200,8 @@ a:hover { color: var(--accent); }
 }
 .button--primary { background: var(--accent); color: var(--on-accent); }
 .button--primary:hover { color: var(--on-accent); filter: brightness(1.08); }
-.button--ghost { background: transparent; color: var(--text); border-color: var(--border); }
+/* Button outlines use --muted, not --border: WCAG 1.4.11 needs 3:1 against the page. */
+.button--ghost { background: transparent; color: var(--text); border-color: var(--muted); }
 .button--ghost:hover { border-color: var(--accent); color: var(--text); }
 
 .tags {
@@ -269,7 +270,7 @@ a:hover { color: var(--accent); }
   font-weight: 500;
   text-decoration: none;
 }
-.site-nav .site-nav__cta { border: var(--button-border-w) solid var(--border); border-radius: var(--button-radius); }
+.site-nav .site-nav__cta { border: var(--button-border-w) solid var(--muted); border-radius: var(--button-radius); }
 
 /* On narrow screens only the Contact link stays in the header. */
 @media (max-width: 34rem) {
