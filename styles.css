@@ -97,6 +97,8 @@
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
+  /* Keeps anchor targets and keyboard-focused elements clear of the sticky header (WCAG 2.4.11). */
+  scroll-padding-top: 4.5rem;
 }
 @media (prefers-reduced-motion: no-preference) {
   html:not([data-motion="off"]) { scroll-behavior: smooth; }
@@ -136,8 +138,6 @@ a:hover { color: var(--accent); }
   outline-offset: 3px;
   border-radius: 2px;
 }
-
-[id] { scroll-margin-top: 4.5rem; }
 
 .wrap {
   max-width: var(--max-width);
