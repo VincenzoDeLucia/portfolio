@@ -340,7 +340,7 @@ a:hover { color: var(--accent); }
   border-radius: var(--radius);
   box-shadow: var(--photo-offset) var(--photo-offset) 0 var(--accent);
 }
-.hero__photo figcaption {
+.hero__location {
   margin-top: calc(var(--photo-offset) + 0.75rem);
   font-family: var(--font-mono);
   font-size: var(--step--1);
